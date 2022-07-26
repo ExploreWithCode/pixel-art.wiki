@@ -3,4 +3,5 @@
 
 Learn more about pixel art here: [Pixel art info](https://en.wikipedia.org/wiki/Pixel_art)
 
-![Pixel Art Cat with Zoom-in Detail](https://en.wikipedia.org/wiki/File:Pixel_Art_Cat_with_Zoom-in_Detail.png)
+![pixel Charmander](https://user-images.githubusercontent.com/109108536/181041606-5b95d931-44b8-4967-8352-8b4cca4f2eb2.png)
+
