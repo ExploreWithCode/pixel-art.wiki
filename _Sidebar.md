@@ -1,1 +1,1 @@
-![Pixel Art Cat with Zoom-in Detail](https://en.wikipedia.org/wiki/File:Pixel_Art_Cat_with_Zoom-in_Detail.png)
+![pixel Yin and Yang](https://user-images.githubusercontent.com/109108536/181042252-d5c40c8d-6c78-42c2-8af8-373b874180ba.png)
