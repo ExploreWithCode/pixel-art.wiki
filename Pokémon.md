@@ -1,7 +1,7 @@
 # [Pokémon](https://en.wikipedia.org/wiki/Pok%C3%A9mon)
+Pikachu
 ![pixel Pikachu](https://user-images.githubusercontent.com/109108536/182371225-7e637597-5591-40f7-9c57-f8cdfefc597e.png)
-![pixel Bulbasaur](https://user-images.githubusercontent.com/109108536/182371238-f809428d-9f08-49ac-b64c-8c40cfb87ecd.png)
-
-***
-
-### 
+Bulbasaur
+![pixel Bulbasaur](https://user-images.githubusercontent.com/109108536/182645143-93e9546c-1276-4e15-ac74-bd58c25b346d.png)
+Charmander
+![pixel Charmander](https://user-images.githubusercontent.com/109108536/182645137-6fdfab30-3986-4769-bb17-687fabb8571d.png)
