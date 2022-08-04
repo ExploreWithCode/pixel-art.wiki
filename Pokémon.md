@@ -5,3 +5,6 @@ Bulbasaur
 ![pixel Bulbasaur](https://user-images.githubusercontent.com/109108536/182645143-93e9546c-1276-4e15-ac74-bd58c25b346d.png)
 Charmander
 ![pixel Charmander](https://user-images.githubusercontent.com/109108536/182645137-6fdfab30-3986-4769-bb17-687fabb8571d.png)
+Mew
+![pixel Mew](https://user-images.githubusercontent.com/109108536/182915537-947e650f-e7d2-43c2-a630-7248cef66b11.png)
+
