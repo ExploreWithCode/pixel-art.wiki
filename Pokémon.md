@@ -7,4 +7,7 @@ Charmander
 ![pixel Charmander](https://user-images.githubusercontent.com/109108536/182645137-6fdfab30-3986-4769-bb17-687fabb8571d.png)
 Mew
 ![pixel Mew](https://user-images.githubusercontent.com/109108536/182915537-947e650f-e7d2-43c2-a630-7248cef66b11.png)
+Mewtwo
+![pixel Mewtwo](https://user-images.githubusercontent.com/109108536/183269522-1178a09a-8d59-45b6-90e9-616ddec1098a.png)
+
 
