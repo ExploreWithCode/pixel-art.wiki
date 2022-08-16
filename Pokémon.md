@@ -11,4 +11,6 @@
 ![pixel Mewtwo](https://user-images.githubusercontent.com/109108536/183269522-1178a09a-8d59-45b6-90e9-616ddec1098a.png)
 ## Vaporeon
 ![pixel Vaporeon](https://user-images.githubusercontent.com/109108536/184548331-c87a476c-18bc-452c-b463-589dda31eabe.png)
+## Flareon
+![pixel Flareon](https://user-images.githubusercontent.com/109108536/184756655-d8632ee3-ceb1-4aea-89a1-f585c81a255e.png)
 
