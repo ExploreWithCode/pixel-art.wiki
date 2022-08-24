@@ -5,6 +5,8 @@
 ![pixel Charmander](https://user-images.githubusercontent.com/109108536/182645137-6fdfab30-3986-4769-bb17-687fabb8571d.png)
 ## Eevee
 ![pixel Eevee](https://user-images.githubusercontent.com/109108536/185455243-b9cf7aa5-5b17-420b-9494-8720b6676eab.png)
+## Ivysaur
+![pixel Ivysaur](https://user-images.githubusercontent.com/109108536/186333807-15538d93-20d8-4e9c-b2c3-e97d043fbc65.png)
 ## Flareon
 ![pixel Flareon](https://user-images.githubusercontent.com/109108536/184756655-d8632ee3-ceb1-4aea-89a1-f585c81a255e.png)
 ## Mew
