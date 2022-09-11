@@ -7,6 +7,8 @@
 ![pixel Venusaur](https://user-images.githubusercontent.com/109108536/188745563-b1f30d38-7052-4b21-9335-cf21f1d070a8.png)
 ### #004 Charmander
 ![pixel Charmander](https://user-images.githubusercontent.com/109108536/182645137-6fdfab30-3986-4769-bb17-687fabb8571d.png)
+### #005 Charmeleon
+![pixel Charmeleon](https://user-images.githubusercontent.com/109108536/189507323-033fba7d-297e-4fb6-b9e5-872c785282bc.png)
 ### #025 Pikachu
 ![pixel Pikachu](https://user-images.githubusercontent.com/109108536/182371225-7e637597-5591-40f7-9c57-f8cdfefc597e.png)
 ### #133 Eevee
