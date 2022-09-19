@@ -11,6 +11,8 @@
 ![pixel Charmeleon](https://user-images.githubusercontent.com/109108536/189507323-033fba7d-297e-4fb6-b9e5-872c785282bc.png)
 ### #006 Charizard
 ![pixel Charizard](https://user-images.githubusercontent.com/109108536/190274394-c811d5de-d665-4913-8d0d-bcd57cb8f18f.png)
+### #007 Squirtle
+![pixel Squirtle](https://user-images.githubusercontent.com/109108536/191074784-42ddb9da-9858-4a26-b27d-d0d0a6faf3d1.png)
 ### #025 Pikachu
 ![pixel Pikachu](https://user-images.githubusercontent.com/109108536/182371225-7e637597-5591-40f7-9c57-f8cdfefc597e.png)
 ### #133 Eevee
