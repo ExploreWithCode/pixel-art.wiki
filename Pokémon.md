@@ -17,6 +17,8 @@
 ![pixel Wartortle](https://user-images.githubusercontent.com/109108536/192023134-d9f2d56e-88ee-4af6-bdfa-91ee1d788793.png)
 ### #009 Blastoise
 ![pixel Blastoise](https://user-images.githubusercontent.com/109108536/193122468-2f2868ad-e220-43ac-bb12-60d54a3bad8f.png)
+### #010 Caterpie
+![pixel Caterpie](https://user-images.githubusercontent.com/109108536/193480860-10b97d7e-68fa-4697-a332-c6e114b0bbd4.png)
 ### #025 Pikachu
 ![pixel Pikachu](https://user-images.githubusercontent.com/109108536/182371225-7e637597-5591-40f7-9c57-f8cdfefc597e.png)
 ### #133 Eevee
