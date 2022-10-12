@@ -19,6 +19,8 @@
 ![pixel Blastoise](https://user-images.githubusercontent.com/109108536/193122468-2f2868ad-e220-43ac-bb12-60d54a3bad8f.png)
 ### #010 Caterpie
 ![pixel Caterpie](https://user-images.githubusercontent.com/109108536/193480860-10b97d7e-68fa-4697-a332-c6e114b0bbd4.png)
+### #011 Metapod
+![pixel Metapod](https://user-images.githubusercontent.com/109108536/195323722-6d482dd3-f67b-4b66-b33d-80d86e1a14d7.png)
 ### #025 Pikachu
 ![pixel Pikachu](https://user-images.githubusercontent.com/109108536/182371225-7e637597-5591-40f7-9c57-f8cdfefc597e.png)
 ### #133 Eevee
